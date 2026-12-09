@@ -50,7 +50,7 @@ title: Professional Certifications
 
 *Together with strategy and governance, this reflects the full lifecycle of AI systems—from initial design and model interaction through deployment, evaluation, and continuous refinement.*
 
-- **[AI Python: Basics of AI Python Coding](https://learn.deeplearning.ai/accomplishments/a94bfd69-7bf5-4c31-9271-7172f1e5cc7e?usp=sharing)**  
+- **[AI Python Coding](https://learn.deeplearning.ai/accomplishments/a94bfd69-7bf5-4c31-9271-7172f1e5cc7e?usp=sharing)**  
 - **[Data Landscape of GenAI for Project Managers](https://www.credly.com/badges/a5870c39-7f40-4e5e-996a-69a6711cbe29/public_url)**  
 - **[Generative AI Overview for Project Managers](https://www.credly.com/badges/75cfe321-b5ee-440a-90e8-7982083ac4ef/public_url)**  
 - **[Prompt Engineering for Project Managers](https://www.credly.com/badges/6baa8e71-c405-4a03-a51c-0c83e4684832/public_url)**  
