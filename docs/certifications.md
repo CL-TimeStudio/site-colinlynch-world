@@ -10,6 +10,21 @@ title: Professional Certifications
 
 ---
 
+## Core Credentials
+
+*The credentials most relevant to AI governance and operating-model work, with the year each was earned. The full list follows.*
+
+| Credential | Issuer | Year |
+|---|---|---|
+| [NIST AI Risk Management Framework Foundation](https://www.credential.net/4f75c912-b4c8-4509-86b3-c959749d7a20) | ITCERTS | 2026 |
+| [Artificial Intelligence: Implications for Business Strategy](https://www.credential.net/c374d944-1545-4b06-8713-c49be9630d8b) | MIT Sloan + CSAIL | 2024 |
+| [Making AI Work: Machine Intelligence for Business and Society](https://www.credential.net/30719a0d-d7a3-4a73-b526-ae25bbcef4d7) | MIT Sloan + MIT Schwarzman College of Computing | 2024 |
+| [Lean Six Sigma Master Black Belt (LSSMBB)](https://www.credential.net/8664cffe-98c4-4762-82a9-79e987513936) | Six Sigma Global Institute | 2025 |
+| [Professional Scrum Master II (PSM II)](https://www.scrum.org/user/470643) | Scrum.org | 2023 |
+| [Professional Scrum Product Owner II (PSPO II)](https://www.scrum.org/user/470643) | Scrum.org | 2023 |
+
+---
+
 ## Executive AI, Governance & Strategy
 
 *Foundational grounding in AI strategy and governance, focused on how intelligent systems are designed, constrained, and aligned for real-world use within enterprise and regulated environments.*
